@@ -129,7 +129,7 @@ window.UPPGIFTER = [
   },
   {
     niva: 3, scen: 'musik',
-    fraga: 'Du går nära vägen. Vad har du i öronen?',
+    fraga: 'Vad har du i öronen?',
     tal: 'Du går nära en trafikerad väg. Vad har du i öronen?',
     val: [
       { ikon: 'horlurar', ord: 'Hörlurar', ratt: false },

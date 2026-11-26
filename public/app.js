@@ -562,7 +562,7 @@
 
     ritaPrickar();
     rita();
-    tala(item.fraga);
+    tala(item.tal || item.fraga);
     spår('level', S.niva);
   }
 
