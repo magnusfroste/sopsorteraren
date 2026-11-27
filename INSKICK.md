@@ -1,30 +1,34 @@
-# Trafikresan – inskick
+# Sopsorteraren – inskick
 
-- **Titel:** Trafikresan – säkert till skolan
-- **URL:** https://trafikresan.shipholm.dev
-- **Kort beskrivning:** Tolv trafiksituationer för åk 1–3: tryck på det du gör för att komma fram säkert – rätt svar ger en stjärna, fel svar en ny chans och en förklaring.
-- **Ämne / årskurs / typ / enhet:** Samhälle / FK–2 / Öva / Alla enheter
-- **Lgr22:** SH.1-3.1.5 – ”Trafikregler och hur man beter sig i trafiken på ett säkert sätt.”
+- **Titel:** Sopsorteraren – var ska skräpet?
+- **URL:** https://sopsorteraren.shipholm.dev
+- **Kort beskrivning:** Femton saker ska i rätt låda: papper, plast, metall, glas, matavfall och farligt avfall. Testa med magnet och vatten – och se vad materialet blir igen.
+- **Ämne / årskurs / typ / enhet:** STEM / FK–2 / Öva / Alla enheter
+- **Lgr22:** KE.1-3.4.1 – ”Hur material kan sorteras efter några egenskaper, till exempel utseende, om de är magnetiska och om de flyter eller sjunker i vatten. Hur materialen kan återvinnas.”
 
 **long_description**
 
-Trafikresan tränar trafikvett i samhällskunskap åk 1–3 (SH.1-3.1.5). Kotten går till skolan och varje
-plats längs vägen är en situation: ett övergångsställe med en bil som kommer, ett trafikljus, en
-grusväg utan trottoar, cykeln hemma, parkerade bilar, mörkret, mobilen i handen, bilbältet, bussen som
-stannat, övergångsstället med cykeln, bollen som rullar ut och hörlurarna nära vägen.
+Sopsorteraren tränar materialkunskap och återvinning i kemi åk 1–3 (KE.1-3.4.1). Kotten har städat i
+skogen och fått en hög med skräp. En sak i taget ritas stort på skärmen, frågan skrivs kort och läses
+upp, och barnet trycker på den låda saken hör hemma i.
 
-Frågan skrivs kort och läses upp, och barnet trycker på en av två stora brickor med bild och ett ord.
-Rätt val ger en grön ram, en stjärna och en förklaring som både skrivs och läses upp. Fel val kostar
-ingen stjärna: brickan skakas, en tipsmening visas, och efter två försök pulserar rätt bricka. Tre
-nivåer med fyra situationer vardera, tolv stjärnor och en resa som tar slut – inga liv, ingen klocka,
-ingen förlorad omgång.
+Nivå 1: papper, plast och metall – tidning, mjölkkartong, tvålflaska, plastmugg och metallock.
+Nivå 2: glas, matavfall och farligt avfall – syltglas, bananskal, batteri, målarfärg och kaffesump.
+Nivå 3: fyra lådor och två undersökningar, en magnet och ett vattenbad. Där ligger fällan som är hela
+poängen: aluminiumfolie är metall men fastnar inte på magneten, konservburken av järn gör det, glas
+sjunker och plast flyter.
 
-Allt ritas i canvas, inga bildfiler eller externa resurser. Varje mening finns som färdig mp3-fil
-(sv-SE), så appen fungerar även när klassrumsplattan är mutad – då finns texten kvar på skärmen.
-Fakta är hämtad från Trafikförordningen 7 kap. 1 §, Transportstyrelsen och NTF; källorna står på
-startskärmen tillsammans med Lgr22-punkten.
+Efter varje rätt svar står det – och sägs – vad materialet blir igen: tidningen blir nytt papper,
+plastflaskan blir ny plast, metallen smälts om, glaset blir nytt glas, matresterna blir biogas och
+biogödsel. Fel svar kostar ingen stjärna: lådan skakar, en ledtråd visas och efter två försök pulserar
+rätt låda. Femton saker, tre nivåer, ungefär fem minuter. All text finns både skriven och inläst, så
+appen fungerar med ljudet avstängt.
 
-- **Kortbild:** `public/kort.png` (1200×900, spelmoment)
-- **Testbevis:** `node verify.cjs` 0 fel (12 uppgifter, 52 röstfiler), nivå 1 spelad med äkta touch
-  (touchStart/touchEnd) till 4 stjärnor, felvägen prövad, 0 px scroll i 1024×768 / 768×1024 /
-  390×844 / 1440×900.
+Fakta är hämtad från Naturvårdsverket och FTI (Förpacknings- och tidningsinsamlingen) om återvinning,
+Avfall Sverige om matavfall till biogas och kommunernas regler för farligt avfall.
+
+- **Kortbild:** `public/kort.png` (1200×900, nivå 3: aluminiumfolie, fyra lådor och de två undersökningarna, inget pålagt)
+- **Testbevis:** `node verify.cjs` 0 fel (15 uppgifter, 71 röstfiler), alla tre nivåer spelade med äkta
+  touch (touchStart/touchEnd) till 5 stjärnor per nivå, felvägen prövad (ledtråd, ingen stjärnförlust,
+  rätt låda pulserar efter två fel), magnet och vatten prövade i nivå 3, 2 mp3-uppspelningar i
+  webbläsaren, 0 px scroll i 1024×768 / 768×1024 / 390×844 / 1440×900.
