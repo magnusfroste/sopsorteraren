@@ -129,3 +129,5 @@ h1{font-size:clamp(28px,5vw,40px); margin:4px 0 10px; letter-spacing:-.5px}
   #nivaKnapp{font-size:15px; padding:6px 12px}
   #ljud{width:44px; height:44px; font-size:20px}
 }
+
+.rost-attribution { margin-top: 14px; font-size: 11px; line-height: 1.4; opacity: .72; }
