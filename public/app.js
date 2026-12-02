@@ -95,9 +95,12 @@
       c.restore();
     } else if (id === 'mjolk') {
       c.fillStyle = '#FFFFFF'; c.strokeStyle = '#D9D3C5'; c.lineWidth = 2;
-      poly(c, [[-40, 44], [40, 44], [40, -34], [0, -64], [-40, -34]]); c.fill(); c.stroke();
+      // a milk carton: the sealed fin on top of the gable
+      rr(c, -24, -74, 48, 12, 2); c.fill(); c.stroke();
+      poly(c, [[-40, 44], [40, 44], [40, -34], [24, -62], [-24, -62], [-40, -34]]); c.fill(); c.stroke();
       c.fillStyle = '#DCE9F2';
-      poly(c, [[-40, -34], [0, -64], [0, -18], [-40, 6]]); c.fill();
+      poly(c, [[-40, -34], [-24, -62], [0, -62], [0, -18], [-40, 6]]); c.fill();
+      c.strokeStyle = '#D9D3C5'; c.beginPath(); c.moveTo(-40, -34); c.lineTo(40, -34); c.stroke();
       c.fillStyle = '#1F6FB2'; c.fillRect(-40, 6, 80, 16);
       c.fillStyle = '#F2B01E'; c.beginPath(); c.arc(0, 32, 9, 0, 7); c.fill();
     } else if (id === 'tval') {
@@ -154,9 +157,14 @@
       c.fillStyle = '#3E8E5A'; c.fillRect(-26, 10, 26, 6);
     } else if (id === 'sump') {
       c.fillStyle = '#F4EFE4'; c.strokeStyle = '#D8D2C4'; c.lineWidth = 2;
-      poly(c, [[-50, -40], [50, -40], [26, 44], [-26, 44]]); c.fill(); c.stroke();
+      // a coffee filter: a crimped paper edge round the grounds
+      var kant = [];
+      for (var q = 0; q <= 10; q++) kant.push([-50 + q * 10, q % 2 ? -46 : -38]);
+      poly(c, kant.concat([[26, 44], [-26, 44]])); c.fill(); c.stroke();
+      c.strokeStyle = '#E2DACB';
+      for (var v = -1; v <= 1; v++) { c.beginPath(); c.moveTo(v * 30, -38); c.lineTo(v * 16, 42); c.stroke(); }
       c.fillStyle = '#6B4A2A';
-      poly(c, [[-44, -26], [44, -26], [24, 38], [-24, 38]]); c.fill();
+      c.beginPath(); c.moveTo(-44, -22); c.quadraticCurveTo(0, -34, 44, -22); c.lineTo(24, 38); c.lineTo(-24, 38); c.closePath(); c.fill();
       c.fillStyle = '#4E341C';
       for (var j = 0; j < 22; j++) {
         c.beginPath(); c.arc(-34 + (j * 37) % 68, -18 + (j * 23) % 50, 3, 0, 7); c.fill();
